@@ -1,0 +1,136 @@
+{
+  "updated_at": "2026-05-02T15:30:00",
+  "total": 8,
+  "trading_dates": ["20260502", "20260429", "20260428", "20260425", "20260424"],
+  "summary": {
+    "bullish_count": 4,
+    "near_ma5_count": 5,
+    "near_ma10_count": 7,
+    "near_ma20_count": 4,
+    "new_entry_count": 2,
+    "fini_buy_count": 5,
+    "site_buy_count": 3
+  },
+  "stocks": [
+    {
+      "symbol": "2330", "name": "台積電",
+      "price": 960.0, "open": 950.0, "high": 965.0, "low": 948.0,
+      "change": "10.00", "volume": 25000000, "trade_value": 24000000000,
+      "ma5": 945.0, "ma10": 930.0, "ma20": 910.0,
+      "ma5_diff": 1.59, "ma10_diff": 3.23, "ma20_diff": 5.49,
+      "is_bullish": true, "close_to_ma5": true, "close_to_ma10": false, "close_to_ma20": false,
+      "is_new_entry": false,
+      "chip": {
+        "fini":   { "label":"外資",   "nets":[8000000, 3000000, 5000000, -1000000, 2000000], "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":3, "consec_sell":0, "first_buy":false, "turned_sell":false, "total_5d":17000000, "today":8000000 },
+        "site":   { "label":"投信",   "nets":[500000, 200000, 300000, 100000, -100000],        "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":4, "consec_sell":0, "first_buy":false, "turned_sell":false, "total_5d":1000000,  "today":500000  },
+        "dealer": { "label":"自營商", "nets":[-200000, 100000, -300000, 200000, 150000],       "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":0, "consec_sell":1, "first_buy":false, "turned_sell":true,  "total_5d":-50000,   "today":-200000 },
+        "total":  { "label":"三大法人","nets":[8300000, 3300000, 5000000, -700000, 2050000],   "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":3, "consec_sell":0, "first_buy":false, "turned_sell":false, "total_5d":17950000, "today":8300000 }
+      }
+    },
+    {
+      "symbol": "2317", "name": "鴻海",
+      "price": 215.5, "open": 212.0, "high": 216.5, "low": 211.0,
+      "change": "3.50", "volume": 35000000, "trade_value": 7542500000,
+      "ma5": 213.0, "ma10": 210.0, "ma20": 205.0,
+      "ma5_diff": 1.17, "ma10_diff": 2.62, "ma20_diff": 5.12,
+      "is_bullish": true, "close_to_ma5": true, "close_to_ma10": false, "close_to_ma20": false,
+      "is_new_entry": false,
+      "chip": {
+        "fini":   { "label":"外資",   "nets":[2000000, 1500000, 800000, 900000, 1200000], "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":5, "consec_sell":0, "first_buy":false, "turned_sell":false, "total_5d":6400000, "today":2000000 },
+        "site":   { "label":"投信",   "nets":[-50000, 100000, 50000, -30000, 20000],       "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":0, "consec_sell":1, "first_buy":false, "turned_sell":true,  "total_5d":90000,   "today":-50000  },
+        "dealer": { "label":"自營商", "nets":[300000, -100000, 200000, 150000, 80000],      "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":1, "consec_sell":0, "first_buy":false, "turned_sell":false, "total_5d":630000,  "today":300000  },
+        "total":  { "label":"三大法人","nets":[2250000, 1500000, 1050000, 1020000, 1300000],"dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":5, "consec_sell":0, "first_buy":false, "turned_sell":false, "total_5d":7120000, "today":2250000 }
+      }
+    },
+    {
+      "symbol": "2454", "name": "聯發科",
+      "price": 1185.0, "open": 1175.0, "high": 1190.0, "low": 1170.0,
+      "change": "15.00", "volume": 3500000, "trade_value": 4147500000,
+      "ma5": 1165.0, "ma10": 1150.0, "ma20": 1130.0,
+      "ma5_diff": 1.72, "ma10_diff": 3.04, "ma20_diff": 4.87,
+      "is_bullish": true, "close_to_ma5": true, "close_to_ma10": false, "close_to_ma20": false,
+      "is_new_entry": true,
+      "chip": {
+        "fini":   { "label":"外資",   "nets":[500000, -200000, 0, 100000, -50000],          "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":1, "consec_sell":0, "first_buy":true,  "turned_sell":false, "total_5d":350000,  "today":500000  },
+        "site":   { "label":"投信",   "nets":[100000, 80000, 60000, 40000, 20000],           "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":5, "consec_sell":0, "first_buy":false, "turned_sell":false, "total_5d":300000,  "today":100000  },
+        "dealer": { "label":"自營商", "nets":[50000, 30000, -20000, 10000, 5000],            "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":2, "consec_sell":0, "first_buy":false, "turned_sell":false, "total_5d":75000,   "today":50000   },
+        "total":  { "label":"三大法人","nets":[650000, -90000, 40000, 150000, -25000],        "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":1, "consec_sell":0, "first_buy":true,  "turned_sell":false, "total_5d":725000,  "today":650000  }
+      }
+    },
+    {
+      "symbol": "2881", "name": "富邦金",
+      "price": 89.5, "open": 89.0, "high": 90.2, "low": 88.5,
+      "change": "0.50", "volume": 40000000, "trade_value": 3580000000,
+      "ma5": 88.5, "ma10": 88.0, "ma20": 87.5,
+      "ma5_diff": 1.13, "ma10_diff": 1.70, "ma20_diff": 2.29,
+      "is_bullish": true, "close_to_ma5": true, "close_to_ma10": true, "close_to_ma20": false,
+      "is_new_entry": false,
+      "chip": {
+        "fini":   { "label":"外資",   "nets":[-300000, -500000, 200000, -100000, 50000],    "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":0, "consec_sell":2, "first_buy":false, "turned_sell":false, "total_5d":-650000, "today":-300000 },
+        "site":   { "label":"投信",   "nets":[200000, 150000, 100000, 80000, 50000],         "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":5, "consec_sell":0, "first_buy":false, "turned_sell":false, "total_5d":580000,  "today":200000  },
+        "dealer": { "label":"自營商", "nets":[100000, 80000, 60000, -20000, 30000],          "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":3, "consec_sell":0, "first_buy":false, "turned_sell":false, "total_5d":250000,  "today":100000  },
+        "total":  { "label":"三大法人","nets":[0, -270000, 360000, -40000, 130000],           "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":0, "consec_sell":0, "first_buy":false, "turned_sell":false, "total_5d":180000,  "today":0       }
+      }
+    },
+    {
+      "symbol": "2303", "name": "聯電",
+      "price": 58.2, "open": 57.8, "high": 58.5, "low": 57.5,
+      "change": "0.40", "volume": 60000000, "trade_value": 3492000000,
+      "ma5": 57.5, "ma10": 56.8, "ma20": 55.5,
+      "ma5_diff": 1.22, "ma10_diff": 2.46, "ma20_diff": 4.86,
+      "is_bullish": true, "close_to_ma5": true, "close_to_ma10": false, "close_to_ma20": false,
+      "is_new_entry": true,
+      "chip": {
+        "fini":   { "label":"外資",   "nets":[1000000, 800000, -200000, 300000, 500000],    "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":2, "consec_sell":0, "first_buy":false, "turned_sell":false, "total_5d":2400000, "today":1000000 },
+        "site":   { "label":"投信",   "nets":[-50000, -30000, -20000, 10000, 0],             "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":0, "consec_sell":3, "first_buy":false, "turned_sell":false, "total_5d":-90000,  "today":-50000  },
+        "dealer": { "label":"自營商", "nets":[200000, 150000, 100000, 80000, 50000],         "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":5, "consec_sell":0, "first_buy":false, "turned_sell":false, "total_5d":580000,  "today":200000  },
+        "total":  { "label":"三大法人","nets":[1150000, 920000, -120000, 390000, 550000],    "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":2, "consec_sell":0, "first_buy":false, "turned_sell":false, "total_5d":2890000, "today":1150000 }
+      }
+    },
+    {
+      "symbol": "2412", "name": "中華電",
+      "price": 132.0, "open": 131.5, "high": 132.5, "low": 131.0,
+      "change": "0.50", "volume": 5000000, "trade_value": 660000000,
+      "ma5": 133.0, "ma10": 134.5, "ma20": 135.0,
+      "ma5_diff": -0.75, "ma10_diff": -1.86, "ma20_diff": -2.22,
+      "is_bullish": false, "close_to_ma5": true, "close_to_ma10": true, "close_to_ma20": false,
+      "is_new_entry": false,
+      "chip": {
+        "fini":   { "label":"外資",   "nets":[-100000, -200000, -150000, -80000, -50000],   "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":0, "consec_sell":5, "first_buy":false, "turned_sell":false, "total_5d":-580000, "today":-100000 },
+        "site":   { "label":"投信",   "nets":[0, 0, 0, 0, 0],                                "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":0, "consec_sell":0, "first_buy":false, "turned_sell":false, "total_5d":0,       "today":0       },
+        "dealer": { "label":"自營商", "nets":[-50000, -30000, -20000, -10000, -5000],        "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":0, "consec_sell":5, "first_buy":false, "turned_sell":false, "total_5d":-115000, "today":-50000  },
+        "total":  { "label":"三大法人","nets":[-150000, -230000, -170000, -90000, -55000],   "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":0, "consec_sell":5, "first_buy":false, "turned_sell":false, "total_5d":-695000, "today":-150000 }
+      }
+    },
+    {
+      "symbol": "2002", "name": "中鋼",
+      "price": 28.90, "open": 28.70, "high": 29.00, "low": 28.60,
+      "change": "0.20", "volume": 100000000, "trade_value": 2890000000,
+      "ma5": 29.10, "ma10": 29.50, "ma20": 30.00,
+      "ma5_diff": -0.69, "ma10_diff": -2.03, "ma20_diff": -3.67,
+      "is_bullish": false, "close_to_ma5": true, "close_to_ma10": false, "close_to_ma20": false,
+      "is_new_entry": false,
+      "chip": {
+        "fini":   { "label":"外資",   "nets":[500000, -100000, 200000, 300000, 400000],     "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":1, "consec_sell":0, "first_buy":false, "turned_sell":false, "total_5d":1300000, "today":500000  },
+        "site":   { "label":"投信",   "nets":[300000, 250000, 180000, 120000, 50000],        "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":5, "consec_sell":0, "first_buy":false, "turned_sell":false, "total_5d":900000,  "today":300000  },
+        "dealer": { "label":"自營商", "nets":[-80000, -60000, 30000, -20000, 10000],         "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":0, "consec_sell":2, "first_buy":false, "turned_sell":false, "total_5d":-120000, "today":-80000  },
+        "total":  { "label":"三大法人","nets":[720000, 90000, 410000, 400000, 460000],        "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":5, "consec_sell":0, "first_buy":false, "turned_sell":false, "total_5d":2080000, "today":720000  }
+      }
+    },
+    {
+      "symbol": "2382", "name": "廣達",
+      "price": 310.5, "open": 308.0, "high": 312.0, "low": 306.5,
+      "change": "2.50", "volume": 12000000, "trade_value": 3726000000,
+      "ma5": 305.0, "ma10": 300.0, "ma20": 290.0,
+      "ma5_diff": 1.80, "ma10_diff": 3.50, "ma20_diff": 7.07,
+      "is_bullish": true, "close_to_ma5": true, "close_to_ma10": false, "close_to_ma20": false,
+      "is_new_entry": false,
+      "chip": {
+        "fini":   { "label":"外資",   "nets":[1200000, 900000, 700000, 500000, 300000],     "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":5, "consec_sell":0, "first_buy":false, "turned_sell":false, "total_5d":3600000, "today":1200000 },
+        "site":   { "label":"投信",   "nets":[400000, 350000, 300000, 250000, 200000],       "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":5, "consec_sell":0, "first_buy":false, "turned_sell":false, "total_5d":1500000, "today":400000  },
+        "dealer": { "label":"自營商", "nets":[100000, 80000, 60000, 40000, 20000],           "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":5, "consec_sell":0, "first_buy":false, "turned_sell":false, "total_5d":300000,  "today":100000  },
+        "total":  { "label":"三大法人","nets":[1700000, 1330000, 1060000, 790000, 520000],   "dates":["20260502","20260429","20260428","20260425","20260424"], "consec_buy":5, "consec_sell":0, "first_buy":false, "turned_sell":false, "total_5d":5400000, "today":1700000 }
+      }
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+.screener-container { display: flex; flex-direction: column; gap: 1.25rem; }
+.update-time { font-size: 0.8rem; color: var(--card-foreground); opacity: 0.6; }
+
+/* ── 摘要卡片 ── */
+.summary-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1rem; }
+.summary-card { display: flex; flex-direction: column; align-items: center; padding: 1rem; border-radius: var(--radius); gap: 0.4rem; transition: transform 0.2s; }
+.summary-card:hover { transform: translateY(-2px); }
+.summary-value { font-size: 1.8rem; font-weight: 700; line-height: 1; }
+.summary-label { font-size: 0.75rem; color: var(--card-foreground); opacity: 0.8; text-align: center; }
+
+/* ── 篩選器 ── */
+.filters { display: flex; align-items: flex-start; flex-wrap: wrap; gap: 0.75rem; padding: 1rem 1.25rem; border-radius: var(--radius); }
+.filter-title { font-size: 0.875rem; font-weight: 600; opacity: 0.7; white-space: nowrap; padding-top: 0.35rem; }
+.filter-options { display: flex; flex-wrap: wrap; gap: 0.4rem; flex: 1; }
+.filter-btn {
+  display: flex; align-items: center; gap: 0.3rem;
+  padding: 0.3rem 0.75rem; border-radius: 2rem;
+  border: 1px solid var(--border); background: transparent;
+  color: var(--foreground); font-size: 0.8rem; cursor: pointer;
+  transition: all 0.15s;
+}
+.filter-btn:hover { border-color: var(--primary); background: rgba(59,130,246,0.1); }
+.filter-btn.active { background: rgba(59,130,246,0.2); border-color: var(--primary); color: var(--primary); font-weight: 600; }
+.filter-result-count { font-size: 0.75rem; opacity: 0.5; margin-left: auto; white-space: nowrap; padding-top: 0.35rem; }
+
+/* ── 表格 ── */
+.table-wrapper { border-radius: var(--radius); overflow-x: auto; min-height: 200px; }
+.screener-table { width: 100%; border-collapse: collapse; text-align: left; white-space: nowrap; }
+.screener-table th, .screener-table td { padding: 0.7rem 0.85rem; border-bottom: 1px solid var(--border); vertical-align: middle; }
+.screener-table th { font-size: 0.75rem; font-weight: 600; color: var(--card-foreground); opacity: 0.7; background: rgba(15,23,42,0.5); }
+.screener-table th.sortable { cursor: pointer; transition: color 0.15s; user-select: none; }
+.screener-table th.sortable:hover { color: var(--primary); opacity: 1; }
+.sort-icon { font-size: 0.7rem; opacity: 0.6; }
+.table-row { transition: background-color 0.15s; }
+.table-row:hover, .table-row.expanded { background: rgba(59,130,246,0.07); }
+
+/* ── 儲存格 ── */
+.rank { font-size: 0.72rem; opacity: 0.4; width: 36px; }
+.stock-id-inner { display: flex; flex-direction: column; gap: 0.1rem; }
+.new-badge { align-self: flex-start; background: linear-gradient(135deg, #ff6b35, #f7931e); color: white; font-size: 0.6rem; font-weight: 800; padding: 0.1rem 0.35rem; border-radius: 0.3rem; margin-bottom: 0.1rem; }
+.symbol { font-weight: 700; color: var(--primary); font-size: 0.9rem; }
+.name { font-size: 0.75rem; opacity: 0.6; }
+.price { font-family: 'Courier New', monospace; font-size: 1rem; font-weight: 600; }
+.trade-value { font-size: 0.82rem; opacity: 0.8; }
+.change-badge { font-size: 0.82rem; font-weight: 600; }
+.change-badge.up { color: var(--danger); }
+.change-badge.down { color: var(--success); }
+.ma-cell { display: flex; flex-direction: column; gap: 0.15rem; }
+.ma-value { font-size: 0.8rem; opacity: 0.7; }
+.diff-badge { display: inline-block; font-size: 0.68rem; font-weight: 600; padding: 0.1rem 0.35rem; border-radius: 0.3rem; }
+.diff-badge.positive { background: rgba(239,68,68,0.15); color: var(--danger); }
+.diff-badge.negative { background: rgba(16,185,129,0.15); color: var(--success); }
+
+/* ── 籌碼欄 ── */
+.chip-col { min-width: 90px; }
+.chip-today { font-size: 0.8rem; font-weight: 600; margin-bottom: 0.2rem; }
+.buy-num { color: var(--danger); }
+.sell-num { color: var(--success); }
+
+.chip-signals { display: flex; flex-wrap: wrap; gap: 0.2rem; }
+.chip-tag {
+  display: inline-block; font-size: 0.65rem; font-weight: 700;
+  padding: 0.1rem 0.4rem; border-radius: 0.35rem; white-space: nowrap;
+}
+.chip-tag.buy       { background: rgba(239,68,68,0.2);   color: var(--danger);  border: 1px solid rgba(239,68,68,0.4); }
+.chip-tag.buy-1     { background: rgba(239,68,68,0.1);   color: var(--danger);  border: 1px solid rgba(239,68,68,0.3); }
+.chip-tag.first     { background: rgba(255,107,53,0.2);  color: #ff6b35;        border: 1px solid rgba(255,107,53,0.5); }
+.chip-tag.sell-turn { background: rgba(16,185,129,0.2);  color: var(--success); border: 1px solid rgba(16,185,129,0.4); }
+.chip-tag.sell      { background: rgba(16,185,129,0.15); color: var(--success); border: 1px solid rgba(16,185,129,0.3); }
+
+/* ── 展開按鈕 ── */
+.expand-btn {
+  padding: 0.25rem 0.6rem; border-radius: 0.5rem;
+  border: 1px solid var(--border); background: rgba(59,130,246,0.1);
+  color: var(--primary); font-size: 0.72rem; cursor: pointer;
+  transition: all 0.15s; white-space: nowrap;
+}
+.expand-btn:hover, .expand-btn.open { background: rgba(59,130,246,0.25); border-color: var(--primary); }
+
+/* ── 籌碼展開列 ── */
+.chip-expand-row td { padding: 0; background: rgba(10, 20, 40, 0.5); border-bottom: 2px solid var(--primary); }
+.chip-panel { padding: 1.25rem 1.5rem; }
+
+.chip-table { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
+.chip-table th { padding: 0.4rem 0.75rem; text-align: center; font-size: 0.72rem; opacity: 0.6; border-bottom: 1px solid var(--border); }
+.chip-table td { padding: 0.5rem 0.75rem; text-align: center; border-bottom: 1px solid rgba(255,255,255,0.05); }
+.chip-inst-name { text-align: left !important; font-weight: 600; color: var(--card-foreground); }
+.chip-num { font-family: 'Courier New', monospace; font-size: 0.78rem; }
+
+/* ── Mini 趨勢條 ── */
+.chip-mini-bar {
+  display: flex; align-items: flex-end; gap: 2px;
+  height: 28px; padding: 2px;
+}
+.chip-bar-cell {
+  flex: 1; border-radius: 2px; min-height: 3px;
+  transition: height 0.3s;
+}
+.chip-bar-cell.buy  { background: rgba(239,68,68,0.6); }
+.chip-bar-cell.sell { background: rgba(16,185,129,0.6); }
+.chip-bar-cell.flat { background: rgba(255,255,255,0.15); height: 3px !important; }
+
+/* ── 狀態標籤 ── */
+.tags { display: flex; gap: 0.35rem; flex-wrap: wrap; }
+.tag { padding: 0.2rem 0.45rem; border-radius: 0.45rem; font-size: 0.68rem; font-weight: 700; white-space: nowrap; }
+.tag-bullish { background: rgba(16,185,129,0.15); color: var(--success); border: 1px solid rgba(16,185,129,0.4); }
+.tag-ma5     { background: rgba(139,92,246,0.15);  color: var(--accent);  border: 1px solid rgba(139,92,246,0.4); }
+.tag-ma10    { background: rgba(245,158,11,0.15);  color: var(--warning); border: 1px solid rgba(245,158,11,0.4); }
+.tag-ma20    { background: rgba(59,130,246,0.15);  color: var(--primary); border: 1px solid rgba(59,130,246,0.4); }
+
+/* ── 狀態 ── */
+.loading-state, .error-state {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 1rem; padding: 3rem; min-height: 200px; text-align: center;
+}
+.error-state code { background: rgba(0,0,0,0.3); padding: 0.4rem 0.8rem; border-radius: 0.5rem; font-size: 0.78rem; }
+.empty-state { padding: 3rem; text-align: center; opacity: 0.5; }
+.spinner { width: 36px; height: 36px; border: 3px solid rgba(255,255,255,0.1); border-top-color: var(--primary); border-radius: 50%; animation: spin 0.8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ── RWD ── */
+@media (max-width: 900px) { .summary-row { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 600px) { .summary-row { grid-template-columns: repeat(2, 1fr); } }

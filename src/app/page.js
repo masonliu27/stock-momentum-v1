@@ -1,66 +1,45 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+import ScreenerTable from '@/components/ScreenerTable';
+import RiskRewardCalc from '@/components/RiskRewardCalc';
+import './page.css';
+
+export const metadata = {
+  title: '台股動能選股 | Taiwan Stock Momentum Screener',
+  description: '找出台股市場中最強勢的多頭排列標的，並快速計算風險報酬比。',
+};
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.js file.</h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main className="dashboard">
+      <header className="dashboard-header glass">
+        <div className="header-content">
+          <h1>🚀 台股動能選股系統</h1>
+          <p>Taiwan Stock Momentum Screener</p>
         </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </header>
+      
+      <div className="dashboard-content">
+        <div className="main-panel">
+          <section className="info-section">
+            <h2>每日成交額前 30 大熱門股</h2>
+            <p>系統自動抓取台股成交金額最高的標的，為您過濾出多頭排列及靠近關鍵均線的機會。</p>
+          </section>
+          <ScreenerTable />
         </div>
-      </main>
-    </div>
+        
+        <aside className="sidebar">
+          <RiskRewardCalc />
+          
+          <div className="strategy-card glass animate-fade-in" style={{ animationDelay: '0.2s', marginTop: '1.5rem' }}>
+            <h3>💡 動能交易策略提示</h3>
+            <ul className="strategy-list">
+              <li><strong>順勢而為：</strong> 僅在多頭排列 (5MA &gt; 10MA &gt; 20MA) 時進場。</li>
+              <li><strong>買在支撐：</strong> 挑選價格剛拉回並靠近 5MA 或 10MA 的標的。</li>
+              <li><strong>嚴格停損：</strong> 跌破 20MA 或前波低點必須無條件出場。</li>
+              <li><strong>風險控管：</strong> 單筆虧損控制在總資金的 1% 到 2% 之間。</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </main>
   );
 }
